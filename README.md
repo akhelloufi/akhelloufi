@@ -1,16 +1,14 @@
-## Hi there 👋
+Salam alikom  , I'm khelloufi 👋
+Full-Stack Developer | C++ & Systems Enthusiast | AI-Assisted Engineering
 
-<!--
-**akhelloufi/akhelloufi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a versatile software developer with a strong foundation in low-level programming (C/C++) and modern high-level frameworks (Java, Python, JS, PHP). I specialize in building modular applications and game engines with a focus on performance and clean architecture.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚡ Technical Strengths:OOP Architecture in Java, and Rapid Prototyping in Python/JS.
+
+🤖 Modern Workflow: I leverage AI tools   to accelerate delivery while maintaining 100% human oversight for security and logic.
+
+🛠 Tech Stack
+Languages: C, C++, Java, Python, PHP, JavaScript
+
+Frameworks/Tools: Processing, Node.js, Git, AI-Prompt Engineering
